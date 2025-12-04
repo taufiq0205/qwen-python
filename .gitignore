@@ -1,0 +1,11 @@
+# Your custom ignores
+/samples
+/hot_folder
+/flash_attn
+/.venv
+
+# Standard Python ignores
+__pycache__/
+*.pyc
+.env
+.DS_Store

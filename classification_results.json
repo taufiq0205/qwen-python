@@ -1,0 +1,30 @@
+[
+  {
+    "pdf_title": "text_fbWHFzHv",
+    "pdf_path": "samples\\text_fbWHFzHv.pdf",
+    "status": "COMPLETED",
+    "timestamp": "2025-11-28T12:37:09.582472",
+    "events": [
+      {
+        "name": "Wedding Ceremony",
+        "date": "02HB OGOS 2020M / 12 ZULHIJJAH 1441H",
+        "time": null
+      }
+    ],
+    "categories": [
+      "Wedding",
+      "Ceremony",
+      "Ceremonial"
+    ],
+    "other_categories": [
+      "Photography",
+      "Portrait",
+      "Event"
+    ],
+    "description": "The image collection documents the wedding of Isamuddin Fitri bin Idrus and Nurul Rasyidah binti Ab Durahman, featuring the ceremony, the couple's attire, family members, and the event's ceremonial elements.",
+    "error": null,
+    "generation_time": 11.3,
+    "processing_time": 16.4,
+    "images_processed": 34
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "pdf_path": "samples\\PBO10513522-acb81506-fcf5-4155-a164-80feeaf43bc7-222900905-PB-LSL1212-Photobook-Jonny dad duplicate 36458.pdf",
+    "pdf_title": "PBO10513522-acb81506-fcf5-4155-a164-80feeaf43bc7-222900905-PB-LSL1212-Photobook-Jonny dad duplicate 36458",
+    "categories": [
+      "wedding",
+      "bride",
+      "gown"
+    ],
+    "other_categories": [
+      "engagement",
+      "dress",
+      "luxury"
+    ],
+    "step1_time": 4.9,
+    "status": "COMPLETED",
+    "events": [
+      {
+        "name": "wedding",
+        "date": "SATURDAY 3RD MAY 2025",
+        "time": "1:45"
+      }
+    ],
+    "description": "A bride is shown with her wedding attire, including a gown and accessories, and a wedding invitation.",
+    "step2_time": 6.4,
+    "total_time": 11.3
+  }
+]

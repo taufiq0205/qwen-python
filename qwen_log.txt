@@ -1,0 +1,68 @@
+Loading Qwen/Qwen3-VL-2B-Instruct with Flash Attention 2...
+Loading weights: 100%|████████████████████| 625/625 [00:01<00:00, 370.09it/s, Materializing param=model.language_model.embed_tokens.weight]
+Model loaded in 4.05s
+
+[After Model Load]
+  GPU Memory Allocated: 3.96 GB
+  GPU Memory Reserved: 3.98 GB
+  GPU Memory Free: 4.03 GB
+  RAM Used: 10.17 GB / 15.85 GB (64.2%)
+
+[After Processor Load]
+  GPU Memory Allocated: 3.96 GB
+  GPU Memory Reserved: 3.98 GB
+  GPU Memory Free: 4.03 GB
+  RAM Used: 10.19 GB / 15.85 GB (64.3%)
+Input preparation took 3.03s
+
+[After Input Preparation]
+  GPU Memory Allocated: 4.03 GB
+  GPU Memory Reserved: 4.05 GB
+  GPU Memory Free: 3.97 GB
+  RAM Used: 10.48 GB / 15.85 GB (66.1%)
+Generating response...
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generation completed in 14.35s
+
+[After Generation]
+  GPU Memory Allocated: 4.03 GB
+  GPU Memory Reserved: 4.74 GB
+  GPU Memory Free: 3.96 GB
+  RAM Used: 10.83 GB / 15.85 GB (68.3%)
+
+============================================================
+OUTPUT:
+============================================================
+This is a heartwarming photograph capturing a tender moment between a woman and her dog on a sandy beach at sunset.
+
+The scene is set on a wide, sandy beach with the ocean stretching out to the horizon. The sun is low, casting a warm, golden glow across the scene, which is characteristic of either sunrise or sunset. The sky is a soft, pale white, and the ocean waves are visible in the background, with a gentle wave breaking near the shore.
+
+In the foreground, a woman with long, dark hair is sitting on the sand, facing the dog. She is wearing a black and white plaid shirt and dark pants. She is smiling warmly, looking at the dog with affection. Her right hand is raised, and she is gently touching the dog's paw, which is extended forward in a playful, high-five gesture.
+
+The dog, a large, light-colored Labrador Retriever, is sitting on the sand, facing the woman. It is wearing a colorful harness with a pattern of paw prints. The dog's front paw is raised, and it is also touching the woman's hand, creating a mutual high-five. The dog's expression is calm and happy, and it appears to be enjoying the moment.
+
+The overall mood of the image is peaceful
+
+[Note: Output may be truncated - increase max_new_tokens for longer responses]
+============================================================
+
+============================================================
+PERFORMANCE METRICS:
+============================================================
+Total execution time: 26.19s
+  - Model loading: 0.00s
+  - Processor loading: 8.80s
+  - Input preparation: 3.03s
+  - Generation: 14.35s
+  - Decoding: 0.00s
+
+Generated tokens: 256
+Tokens per second: 17.84
+Time per token: 56.06ms
+
+[Final]
+  GPU Memory Allocated: 4.03 GB
+  GPU Memory Reserved: 4.74 GB
+  GPU Memory Free: 3.96 GB
+  RAM Used: 10.83 GB / 15.85 GB (68.3%)
+============================================================

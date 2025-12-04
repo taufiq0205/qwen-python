@@ -1,0 +1,12 @@
+# PyTorch with CUDA 12.1 support
+# Install with: pip install -r requirements.txt --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+transformers
+psutil
+accelerate
+einops
+bitsandbytes  # For hybrid quantization
+PyMuPDF  # PDF processing
+Pillow  # Image handling
